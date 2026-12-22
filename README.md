@@ -1,5 +1,10 @@
 # Demo Repository
 
+<!-- STANDARDS_BADGES_START -->
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Runtime-Slayers/demo-repository/badge)](https://scorecard.dev/viewer/?uri=github.com/Runtime-Slayers/demo-repository)
+[![REUSE status](https://api.reuse.software/badge/github.com/Runtime-Slayers/demo-repository)](https://api.reuse.software/info/github.com/Runtime-Slayers/demo-repository)
+<!-- STANDARDS_BADGES_END -->
+
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 ![Demo](https://img.shields.io/badge/Domain-Demo-blue)
 
